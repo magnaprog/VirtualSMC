@@ -5,6 +5,8 @@ VirtualSMC Changelog
 - Fixed wrong power readings in SMCProcessor when an energy counter wraps around or starts again after sleep
 - Fixed jumping power readings in SMCProcessor, the energy is now divided by the time between its samples
 - Stopped SMCProcessor from waking hyper-threaded cores it does not read
+- Fixed first battery rate estimate after boot in SMCBatteryManager
+- Stopped the SMCBatteryManager request timer from running when there are no requests
 
 #### v1.3.8
 - Reduced unneeded power source notifications to remove repeated "PMRD: clamshell closed 0, disabled 0/0, desktopMode 0, ac 0" messages in kernel log
